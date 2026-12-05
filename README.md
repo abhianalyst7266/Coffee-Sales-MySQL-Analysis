@@ -113,5 +113,3 @@ The screenshots folder contains MySQL query execution and result outputs, provid
 
 Aspiring Data Analyst
 **Skills:** SQL | MySQL | Python | Excel | Power BI
-&#x20; Feel free to explore the SQL queries, datasets, and project documentation.
-\</p>
